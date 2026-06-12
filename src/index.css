@@ -1,0 +1,28 @@
+body{
+ margin:0;
+ font-family:Segoe UI;
+ background:#0f172a;
+ color:white;
+}
+
+.navbar{
+ display:flex;
+ padding:10px;
+ background:#1e293b;
+}
+
+input{
+ flex:1;
+ padding:12px;
+ border:none;
+ border-radius:8px;
+}
+
+button{
+ margin-left:10px;
+ padding:12px 25px;
+ border:none;
+ border-radius:8px;
+ background:#2563eb;
+ color:white;
+}
